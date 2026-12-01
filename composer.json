@@ -5,7 +5,7 @@
     "license": "MIT",
     "require": {
         "php": "^8.1",
-        "bandwidth/sdk": "14.0.1",
+        "bandwidth/sdk": "15.1.1",
         "slim/slim": "4.15.3",
         "slim/psr7": "1.8.0"
     },
